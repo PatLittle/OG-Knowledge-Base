@@ -1,6 +1,6 @@
 {
   "api_base": "https://open.canada.ca/data/api/action/",
-  "checked_at": "2026-12-26T14:06:51Z",
+  "checked_at": "2026-12-27T14:28:26Z",
   "schemas": [
     {
       "kind": "dataset",
